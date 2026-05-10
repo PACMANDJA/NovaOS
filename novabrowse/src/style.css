@@ -1,0 +1,1 @@
+body{margin:0;background:#090b14;color:#7df9ff;font-family:system-ui}#chrome{display:flex;gap:8px;padding:10px;background:#11182a;box-shadow:0 0 20px #00e5ff55}input{flex:1;background:#0e1322;color:#7df9ff;border:1px solid #00e5ff55}button{background:#131d33;color:#7df9ff;border:1px solid #ff00ff55}iframe{width:100%;height:calc(100vh - 52px);border:0}

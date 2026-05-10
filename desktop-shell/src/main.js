@@ -1,0 +1,2 @@
+const { app, BrowserWindow } = require('electron'); const path=require('path');
+function create(){const w=new BrowserWindow({fullscreen:true,webPreferences:{nodeIntegration:true,contextIsolation:false}});w.loadFile(path.join(__dirname,'index.html'));w.webContents.on('render-process-gone',()=>w.loadFile(path.join(__dirname,'crash.html')));} app.whenReady().then(create); app.on('window-all-closed',()=>app.quit());

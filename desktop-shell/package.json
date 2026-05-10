@@ -1,0 +1,10 @@
+{
+  "name": "nova-shell",
+  "version": "1.0.0",
+  "main": "src/main.js",
+  "scripts": {
+    "build": "mkdir -p dist && cp -r src/* dist/ && cp scripts/nova-shell dist/nova-shell && chmod +x dist/nova-shell",
+    "start": "electron ."
+  },
+  "dependencies": {"electron":"^31.0.0"}
+}

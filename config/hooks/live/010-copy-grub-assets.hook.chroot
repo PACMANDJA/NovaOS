@@ -1,0 +1,4 @@
+#!/bin/sh
+set -e
+mkdir -p /boot/grub
+cp -f /usr/share/novos/grub.cfg /boot/grub/grub.cfg || true
