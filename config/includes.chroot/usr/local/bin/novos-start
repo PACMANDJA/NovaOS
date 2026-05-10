@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+export NOVOS_HOME=/opt/novos
+if [ -x "$NOVOS_HOME/desktop-shell/nova-shell" ]; then
+  "$NOVOS_HOME/desktop-shell/nova-shell"
+else
+  xterm -e 'echo Nova Shell binary missing; bash'
+fi

@@ -1,0 +1,10 @@
+# Generated runtime assets
+iso/boot/grub/novos-splash.png
+config/includes.chroot/boot/grub/novos-splash.png
+wallpapers/novos-wallpaper.png
+config/includes.chroot/usr/share/backgrounds/novos/wallpaper.png
+
+# Build artifacts
+out/
+.build/
+.project-iso-stage/

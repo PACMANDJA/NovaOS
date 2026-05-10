@@ -1,0 +1,12 @@
+{
+  "name": "novabrowse",
+  "version": "1.0.0",
+  "main": "src/main.js",
+  "scripts": {
+    "build": "mkdir -p dist && cp -r src/* dist/ && cp package.json dist/",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^31.0.0"
+  }
+}

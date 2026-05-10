@@ -1,0 +1,17 @@
+live-boot
+systemd-sysv
+xorg
+openbox
+lightdm
+lightdm-gtk-greeter
+network-manager
+pulseaudio
+alsa-utils
+xterm
+python3
+python3-psutil
+nodejs
+npm
+wget
+curl
+pcmanfm
