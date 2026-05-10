@@ -1,4 +1,9 @@
 # NovaOS
+ codex/create-novaos-complete-operating-system-project
+A brand new OS made by AI.
+Use setup.exe to Install.
+Some Computers may not be compatible and will crash, A crash screen will display if it crashes.
+main
 
 NovaOS is a cyberpunk-themed, Linux-based live ISO project featuring:
 - GRUB boot menu + custom splash
