@@ -81,11 +81,11 @@ Output ISO: `out/NovaOS-Installer-ISO.iso`
 
 ## Test in VirtualBox
 
-1. Open VirtualBox -> **New**
+1. Open VirtualBox to **New**
 2. Name: `NovaOS`, Type: Linux, Version: Ubuntu (64-bit)
 3. RAM: 4096 MB, CPUs: 2+
 4. Create VDI: 20 GB dynamic
-5. Settings -> Storage -> attach `out/NovaOS-Installer-ISO.iso`
+5. Settings to Storage to attach `out/NovaOS-Installer-ISO.iso`
 6. Boot VM and select **Boot NovaOS Live** from GRUB.
 
 ## Burn to USB with Ventoy
@@ -128,7 +128,7 @@ NovaOS now includes a dual installer strategy in `windows-installer/`:
      - **Fresh Install**: stages full wipe intent for NovaOS installer.
    - Adds a boot menu entry `NovaOS Installer`; on reboot users can launch NovaOS setup.
 
-> Important: destructive disk operations are intentionally deferred to the Linux-side NovaOS installer UI for safety.
+Important: destructive disk operations are intentionally deferred to the Linux-side NovaOS installer UI for safety.
 
 ## Single ISO distribution (bootable + everything included)
 
